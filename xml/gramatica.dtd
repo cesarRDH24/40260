@@ -1,0 +1,18 @@
+<!ELEMENT comida (pedido, preparacion, entrega)>
+
+<!ELEMENT pedido (producto)>
+<!ELEMENT producto (#PCDATA)>
+
+<!ELEMENT preparacion (paso+)>
+
+<!ELEMENT paso (cocinar | armar | agregar)>
+
+<!ELEMENT cocinar EMPTY>
+<!ATTLIST cocinar tiempo CDATA #REQUIRED>
+
+<!ELEMENT armar EMPTY>
+
+<!ELEMENT agregar EMPTY>
+<!ATTLIST agregar ingrediente CDATA #REQUIRED>
+
+<!ELEMENT entrega EMPTY>

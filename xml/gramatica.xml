@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE comida SYSTEM "gramatica.dtd">
+
+<comida>
+
+    <pedido>
+        <producto>hamburguesa</producto>
+    </pedido>
+
+    <preparacion>
+        <paso>
+            <cocinar tiempo="5"/>
+        </paso>
+
+        <paso>
+            <agregar ingrediente="lechuga"/>
+        </paso>
+
+        <paso>
+            <agregar ingrediente="queso"/>
+        </paso>
+
+        <paso>
+            <armar/>
+        </paso>
+    </preparacion>
+
+    <entrega/>
+
+</comida>
